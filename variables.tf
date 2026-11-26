@@ -8,5 +8,5 @@ variable "key_name" {
 }
 
 variable "my_ip" {
-  description = "Your public IPv4 address with /32"
+  description = "152.58.17.91/32"
 }
